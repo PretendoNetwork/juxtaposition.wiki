@@ -41,3 +41,43 @@ so, there's also the checkmark thingamajigger that you see. that's here too, alo
 - starred users
 
 - and many more~~!
+
+## examples for the people who like learning that way
+
+standard permissions
+```yaml
+# one highlight of juxtaposition, the ease of use with
+# community creation
+communities:
+  
+  # it's this easy
+  -
+  
+    # community name
+    name: "general"
+
+    # icon
+    icon: None
+
+    # banner
+    banner: None
+
+    # permission levels
+    permissions:
+
+      # minimum permission level required
+      # to have moderation perms
+      moderate: 2
+
+      # minimum permission level required
+      # to post
+      post: 3
+
+      # minimum permission level required
+      # to comment
+      comment: 3
+
+      # minimum permission level required
+      # to view posts
+      view: 4
+```
